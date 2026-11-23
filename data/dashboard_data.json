@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T08:01:36Z",
+  "generated_at": "2026-11-23T09:02:11Z",
   "metrics": {
     "K01": {
       "observation_id": 126,
@@ -28,17 +28,17 @@
       "provenance_type": "DIRECT_PUBLIC"
     },
     "K02": {
-      "observation_id": 130,
+      "observation_id": 131,
       "metric_id": "K02",
       "period_start": "2026-01-01",
       "period_end": "2026-04-22",
       "value": 35991.6,
       "unit": "MW",
       "source_id": "S07",
-      "publication_date": "2026-11-16",
+      "publication_date": "2026-11-23",
       "effective_start": null,
       "effective_end": null,
-      "ingested_at": "2026-11-16T07:57:21Z",
+      "ingested_at": "2026-11-23T08:58:53Z",
       "scope_version": "v1.0",
       "qa_status": "pass",
       "raw_source_ref": "https://www.egat.co.th/home/statistics-demand-latest/",
@@ -1879,7 +1879,7 @@
   },
   "weekly_digest": [
     {
-      "refresh_date": "2026-11-16",
+      "refresh_date": "2026-11-23",
       "rank": 1,
       "category": "Policy & regulation",
       "headline": "PDP2026 hearing sets a 50.9 GW first-stage build envelope",
@@ -1890,7 +1890,7 @@
       "event_date": "2026-09-08"
     },
     {
-      "refresh_date": "2026-11-16",
+      "refresh_date": "2026-11-23",
       "rank": 2,
       "category": "Market design",
       "headline": "Direct PPA policy direction broadens clean-power access for industry",
@@ -1901,18 +1901,31 @@
       "event_date": "2026-08-31"
     },
     {
-      "refresh_date": "2026-11-16",
+      "refresh_date": "2026-11-23",
       "rank": 3,
       "category": "Project & investment",
-      "headline": "01 October 2026 Notification of the commercial operation commencement of a municipal waste-to-energy power project Read More",
-      "one_fact": "Notification of the commercial operation commencement of a municipal waste-to-energy power project | Gulf Development",
+      "headline": "18 Nov 2026 Update on the Commercial Operation of Nakwol, the Signing of REC Sale and Purchase Agreements for Hanbit, and the Investment in Unison Energy Co., Ltd., a new subsidiary in the Republic of Korea Read More",
+      "one_fact": "18 Nov 2026 Update on the Commercial Operation of Nakwol, the Signing of REC Sale and Purchase Agreements for Hanbit, and the Investment in Unison Energy Co., Ltd., a new subsidiary in the Republic of Korea Read More",
       "why_it_matters": "It is evidence that the contracted renewable pipeline is converting into operating capacity rather than remaining only an award or announcement.",
       "score": 8,
-      "source_url": "https://investor.gulf.co.th/en/document/viewer/204039/notification-of-the-commercial-operation-commencement-of-a-municipal-waste-to-energy-power-project",
-      "event_date": "2026-11-05"
+      "source_url": "https://ir.listedcompany.com/tracker.pl?type=6&amp;id=2635358",
+      "event_date": "2026-11-18"
     }
   ],
   "market_events": [
+    {
+      "event_date": "2026-11-18",
+      "category": "Project & investment",
+      "topic": "Project COD",
+      "company": "BGRIM",
+      "title": "18 Nov 2026 Update on the Commercial Operation of Nakwol, the Signing of REC Sale and Purchase Agreements for Hanbit, and the Investment in Unison Energy Co., Ltd., a new subsidiary in the Republic of Korea Read More",
+      "capacity_mw": null,
+      "status_after": "COD",
+      "materiality_score": 8,
+      "confidence": 0.95,
+      "source_name": "B.Grimm Power SET announcements",
+      "source_url": "https://ir.listedcompany.com/tracker.pl?type=6&amp;id=2635358"
+    },
     {
       "event_date": "2026-11-16",
       "category": "Project & investment",
@@ -2279,6 +2292,19 @@
     },
     {
       "event_date": null,
+      "category": "Grid & system",
+      "topic": "Grid / transmission",
+      "company": null,
+      "title": "แผนด้านพลังงาน",
+      "capacity_mw": null,
+      "status_after": null,
+      "materiality_score": 10,
+      "confidence": 0.75,
+      "source_name": "EPPO news",
+      "source_url": "https://www.eppo.go.th/plan-policy/energy-plan/แผนพัฒนากำลังผลิตไฟฟ้า"
+    },
+    {
+      "event_date": null,
       "category": "Policy & regulation",
       "topic": "PDP2026",
       "company": null,
@@ -2476,19 +2502,6 @@
       "event_date": null,
       "category": "Grid & system",
       "topic": "Grid / transmission",
-      "company": null,
-      "title": "แผนด้านพลังงาน",
-      "capacity_mw": null,
-      "status_after": null,
-      "materiality_score": 7,
-      "confidence": 0.75,
-      "source_name": "EPPO news",
-      "source_url": "https://www.eppo.go.th/plan-policy/energy-plan/แผนพัฒนากำลังผลิตไฟฟ้า"
-    },
-    {
-      "event_date": null,
-      "category": "Grid & system",
-      "topic": "Grid / transmission",
       "company": "GUNKUL",
       "title": "Energy Business",
       "capacity_mw": null,
@@ -2549,19 +2562,6 @@
       "confidence": 0.75,
       "source_name": "GUNKUL SET announcements",
       "source_url": "https://www.gunkul.com/en/businesses/high-voltage-equipment-business"
-    },
-    {
-      "event_date": null,
-      "category": "Grid & system",
-      "topic": "Grid / transmission",
-      "company": "GUNKUL",
-      "title": "Transmission Lines",
-      "capacity_mw": null,
-      "status_after": null,
-      "materiality_score": 7,
-      "confidence": 0.75,
-      "source_name": "GUNKUL SET announcements",
-      "source_url": "https://www.gunkul.com/en/businesses/high-voltage-equipment-business/transmission-lines"
     }
   ],
   "applicable_tariff_event": {

@@ -1,11 +1,11 @@
 ﻿source_id,last_success_at,last_item_date,last_item_url,last_hash,consecutive_failures,last_error
-S09,2026-09-14T06:16:42Z,,,91355ceb30c40e62e68957c25333ea9a1964e0508e6edab43a2f4f26891b9353,2,"HTTPSConnectionPool(host='www.erc.or.th', port=443): Max retries exceeded with url: /th/news-release (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.erc.or.th', port=443) at 0x7d8a9b911580>, 'Connection to www.erc.or.th timed out. (connect timeout=30)'))"
-S16,2026-11-16T08:01:07Z,2026-11-05,https://investor.gulf.co.th/en/document/viewer/204039/notification-of-the-commercial-operation-commencement-of-a-municipal-waste-to-energy-power-project,024d93d4d250516edb53bade461999901ffe35a882a1aaa9cab408d0d06d08cb,0,
-S18,2026-11-16T08:00:57Z,,,7530e5e0e890dcd719a67eb760179b57221a99674f814fb113f7835d8422d9e1,0,
-S19,2026-11-16T08:01:00Z,,,5c7f4394a03bd61e0be435f774d40a5d5bf74d0a4d44746baffd93d55ea7e9a0,0,
-S20,2026-11-16T08:01:19Z,2026-11-09,https://hub.optiwise.io/en/documents/234040/644370581AD2C7302A43725E1ADAC538670F7A596FD3B338604206281CDFC74D1731035D6EDDC73D1531775F19D2B03165316C1E4E8DCF3A6E437B5C1AD9C3396143725C1CD3CC3C66366C1E4E8D_280920261700268940E.pdf,f4d2f484788d56b583281a2a53d67f2ce5ced1e6df38e02f606e27f35c6a96dd,0,
-S21,2026-11-16T08:01:26Z,2026-11-16,javascript:;,dc929adc6a692cc876ec80e44f972e4e90020072310c70bf4d7661b748251e1d,0,
-S22,2026-11-16T08:01:30Z,,,2720df724e367f5dbd4ed06c3526e07d1dfc6422db0cf9197ad24ef204de0a16,0,
-S23,2026-11-16T08:01:34Z,,,f54a78aa4de4f05426fd2b09cf3bff227aafe86cdde38f70b7a25656b6d0c53f,0,
-S24,2026-11-16T08:01:36Z,,,5764fd78a9c06692a62aa80248e574a969a29afb1c509dee8d0cfd02c06c845e,0,
-S26,2026-09-14T06:17:08Z,2026-07-15,https://www.erc.or.th/th/listen-to-opinions/602,3f36c3213adf8ba27fc8a59497064dc0c68ba943b6fb66e8e6c50af5f2bbdd48,2,"HTTPSConnectionPool(host='www.erc.or.th', port=443): Max retries exceeded with url: /th/listen-to-opinions/content (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.erc.or.th', port=443) at 0x7d8a9b912600>, 'Connection to www.erc.or.th timed out. (connect timeout=30)'))"
+S09,2026-09-14T06:16:42Z,,,91355ceb30c40e62e68957c25333ea9a1964e0508e6edab43a2f4f26891b9353,3,"HTTPSConnectionPool(host='www.erc.or.th', port=443): Max retries exceeded with url: /th/news-release (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.erc.or.th', port=443) at 0x7d01391f1700>, 'Connection to www.erc.or.th timed out. (connect timeout=30)'))"
+S16,2026-11-23T09:01:44Z,2026-11-05,https://investor.gulf.co.th/en/document/viewer/204039/notification-of-the-commercial-operation-commencement-of-a-municipal-waste-to-energy-power-project,415aa95b45ee0a212b0e672a5ae502c787aff844a714b96709dd1ac2197d6122,0,
+S18,2026-11-23T09:01:36Z,2026-11-15,https://www.eppo.go.th/category/information-services/advertise/news-eppo,bcd6d047af6d40e894a446619fcd33a9dd81b5fda4881c5a8555eced4a3c2d00,0,
+S19,2026-11-23T09:01:39Z,,,ee9ac72e3b91a1db2e41c8733e493536f4dc62fc7cefcd2e741c33cfda359dbc,0,
+S20,2026-11-23T09:01:55Z,2026-11-09,https://hub.optiwise.io/en/documents/234040/644370581AD2C7302A43725E1ADAC538670F7A596FD3B338604206281CDFC74D1731035D6EDDC73D1531775F19D2B03165316C1E4E8DCF3A6E437B5C1AD9C3396143725C1CD3CC3C66366C1E4E8D_280920261700268940E.pdf,3b6eabf7b3eb5921c983e411c65847da3ca2602c50a0de0b15d8f8bfa9fbb191,0,
+S21,2026-11-23T09:02:02Z,2026-11-16,javascript:;,fca3c26b8ac62a4935655fd26f039171d3799b46adc966417a75506106b3d179,0,
+S22,2026-11-23T09:02:06Z,2026-11-18,https://ir.listedcompany.com/tracker.pl?type=6&amp;id=2635358,8b79a7f09a580d315b7e8dff84cfb3d123138c2c48670a64ed8386abf27b0e80,0,
+S23,2026-11-23T09:02:10Z,,,62469868e471e9216104e0c1ab9a3d1916263148d21f10f145f558ea36d91b7e,0,
+S24,2026-11-23T09:02:11Z,,,76bf3f86258fd7e124c7588a2d1b3a3a8b14cb942eb3b0b3eb52ae24cf466c49,0,
+S26,2026-09-14T06:17:08Z,2026-07-15,https://www.erc.or.th/th/listen-to-opinions/602,3f36c3213adf8ba27fc8a59497064dc0c68ba943b6fb66e8e6c50af5f2bbdd48,3,"HTTPSConnectionPool(host='www.erc.or.th', port=443): Max retries exceeded with url: /th/listen-to-opinions/content (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.erc.or.th', port=443) at 0x7d01391f1c10>, 'Connection to www.erc.or.th timed out. (connect timeout=30)'))"
