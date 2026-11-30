@@ -1,4 +1,7 @@
 ﻿event_date,category,topic,company,title,capacity_mw,status_after,materiality_score,confidence,review_status,source_name,source_url
+2026-11-26,Project & investment,Power / renewables project,GULF,26 November 2026 Acquisition of shares in five solar power projects from Electricity Generating Public Company Limited Read More,,,5,0.95,auto,GULF SET announcements,https://investor.gulf.co.th/en/document/viewer/208564/acquisition-of-shares-in-five-solar-power-projects-from-electricity-generating-public-company-limited
+2026-11-26,Project & investment,Power / renewables project,GULF,05 November 2026 Financial Statement Quarter 3/2026 (Reviewed) Read More,,,5,0.95,auto,GULF SET announcements,javascript:;
+2026-11-26,Project & investment,Power / renewables project,GPSC,26 Nov 2026 Notification of the dissolution of Global Renewable Power Company Limited and Global Renewable Power China (Shanghai) Company Limited,,,5,0.95,auto,GPSC SET announcements,https://ir.listedcompany.com/tracker.pl?type=6&amp;id=2636504
 2026-11-18,Project & investment,Project COD,BGRIM,"18 Nov 2026 Update on the Commercial Operation of Nakwol, the Signing of REC Sale and Purchase Agreements for Hanbit, and the Investment in Unison Energy Co., Ltd., a new subsidiary in the Republic of Korea Read More",,COD,8,0.95,auto,B.Grimm Power SET announcements,https://ir.listedcompany.com/tracker.pl?type=6&amp;id=2635358
 2026-11-16,Project & investment,Project PPA,EGCO,16 November 2026 Financial Statement Quarter 3/2026 (Reviewed) Explore More,,PPA signed,7,0.95,auto,EGCO SET announcements,javascript:;
 2026-11-16,Project & investment,Project PPA,EGCO,11 November 2026 Execution of Power Purchase Agreement for All 11 Ground-Mounted Solar Power Project Explore More,,PPA signed,7,0.95,auto,EGCO SET announcements,https://www.egco.com/en/document/viewer/206589/execution-of-power-purchase-agreement-for-all-11-ground-mounted-solar-power-project
@@ -65,6 +68,8 @@
 ,Project & investment,Power / renewables project,GPSC,Renewable Energy,,,4,0.75,auto,GPSC SET announcements,https://www.gpscgroup.com/en/business/project?category=3
 ,Project & investment,Power / renewables project,GPSC,Good Corporate Governance Policy and Code of Conduct,,,4,0.75,auto,GPSC SET announcements,https://www.gpscgroup.com/en/cg/good-corporate-governance-policy-and-code-of-conduct
 ,Project & investment,Power / renewables project,GPSC,Energy Storage System,,,4,0.75,auto,GPSC SET announcements,https://www.gpscgroup.com/en/search?q=Energy%20Storage%20System
+,Project & investment,Power / renewables project,BGRIM,Energy & Digital Solutions,,,4,0.75,auto,B.Grimm Power SET announcements,javascript:void(0)
+,Project & investment,Power / renewables project,BGRIM,Solar Rooftop,,,4,0.75,auto,B.Grimm Power SET announcements,https://www.bgrimmpower.com/en/energy-digital-solutions/solar-rooftop
 ,Other,,,ประมวลหลักการปฏิบัติ (Code of Practice),,,2,0.75,auto,ERC news releases,https://www.erc.or.th/th/code-of-practice
 ,Other,,,กฎหมายการรับซื้อไฟฟ้า,,,2,0.75,auto,ERC news releases,https://www.erc.or.th/th/news-release
 ,Other,,,ประมวลหลักการปฏิบัติ (Code Of Practice: CoP),,,2,0.75,auto,ERC news releases,https://www.erc.or.th/th/news-release

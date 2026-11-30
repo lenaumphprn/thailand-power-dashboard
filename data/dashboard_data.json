@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T09:02:11Z",
+  "generated_at": "2026-11-30T09:53:15Z",
   "metrics": {
     "K01": {
       "observation_id": 126,
@@ -28,28 +28,28 @@
       "provenance_type": "DIRECT_PUBLIC"
     },
     "K02": {
-      "observation_id": 131,
+      "observation_id": 132,
       "metric_id": "K02",
       "period_start": "2026-01-01",
       "period_end": "2026-04-22",
       "value": 35991.6,
       "unit": "MW",
       "source_id": "S07",
-      "publication_date": "2026-11-23",
+      "publication_date": "2026-11-30",
       "effective_start": null,
       "effective_end": null,
-      "ingested_at": "2026-11-23T08:58:53Z",
+      "ingested_at": "2026-11-30T09:49:52Z",
       "scope_version": "v1.0",
       "qa_status": "pass",
       "raw_source_ref": "https://www.egat.co.th/home/statistics-demand-latest/",
       "note": null,
       "details": {
         "growth_pct": 4.117356074785272,
-        "latest_month": 9.0,
-        "latest_monthly_change_pct": -0.72,
-        "latest_monthly_peak_date": "2026-09-09",
-        "latest_monthly_peak_mw": 32376.8,
-        "latest_monthly_peak_time": "19:21",
+        "latest_month": 10.0,
+        "latest_monthly_change_pct": 0.45,
+        "latest_monthly_peak_date": "2026-10-24",
+        "latest_monthly_peak_mw": 32523.3,
+        "latest_monthly_peak_time": "20:40",
         "peak_time": "20:50",
         "prior_year": 2025.0,
         "prior_year_peak_mw": 34568.3
@@ -1879,7 +1879,7 @@
   },
   "weekly_digest": [
     {
-      "refresh_date": "2026-11-23",
+      "refresh_date": "2026-11-30",
       "rank": 1,
       "category": "Policy & regulation",
       "headline": "PDP2026 hearing sets a 50.9 GW first-stage build envelope",
@@ -1890,7 +1890,7 @@
       "event_date": "2026-09-08"
     },
     {
-      "refresh_date": "2026-11-23",
+      "refresh_date": "2026-11-30",
       "rank": 2,
       "category": "Market design",
       "headline": "Direct PPA policy direction broadens clean-power access for industry",
@@ -1901,7 +1901,7 @@
       "event_date": "2026-08-31"
     },
     {
-      "refresh_date": "2026-11-23",
+      "refresh_date": "2026-11-30",
       "rank": 3,
       "category": "Project & investment",
       "headline": "18 Nov 2026 Update on the Commercial Operation of Nakwol, the Signing of REC Sale and Purchase Agreements for Hanbit, and the Investment in Unison Energy Co., Ltd., a new subsidiary in the Republic of Korea Read More",
@@ -1913,6 +1913,45 @@
     }
   ],
   "market_events": [
+    {
+      "event_date": "2026-11-26",
+      "category": "Project & investment",
+      "topic": "Power / renewables project",
+      "company": "GULF",
+      "title": "26 November 2026 Acquisition of shares in five solar power projects from Electricity Generating Public Company Limited Read More",
+      "capacity_mw": null,
+      "status_after": null,
+      "materiality_score": 5,
+      "confidence": 0.95,
+      "source_name": "GULF SET announcements",
+      "source_url": "https://investor.gulf.co.th/en/document/viewer/208564/acquisition-of-shares-in-five-solar-power-projects-from-electricity-generating-public-company-limited"
+    },
+    {
+      "event_date": "2026-11-26",
+      "category": "Project & investment",
+      "topic": "Power / renewables project",
+      "company": "GULF",
+      "title": "05 November 2026 Financial Statement Quarter 3/2026 (Reviewed) Read More",
+      "capacity_mw": null,
+      "status_after": null,
+      "materiality_score": 5,
+      "confidence": 0.95,
+      "source_name": "GULF SET announcements",
+      "source_url": "javascript:;"
+    },
+    {
+      "event_date": "2026-11-26",
+      "category": "Project & investment",
+      "topic": "Power / renewables project",
+      "company": "GPSC",
+      "title": "26 Nov 2026 Notification of the dissolution of Global Renewable Power Company Limited and Global Renewable Power China (Shanghai) Company Limited",
+      "capacity_mw": null,
+      "status_after": null,
+      "materiality_score": 5,
+      "confidence": 0.95,
+      "source_name": "GPSC SET announcements",
+      "source_url": "https://ir.listedcompany.com/tracker.pl?type=6&amp;id=2636504"
+    },
     {
       "event_date": "2026-11-18",
       "category": "Project & investment",
@@ -2523,45 +2562,6 @@
       "confidence": 0.75,
       "source_name": "GUNKUL SET announcements",
       "source_url": "https://www.gunkul.com/en/businesses/energy-business/solar-farm"
-    },
-    {
-      "event_date": null,
-      "category": "Grid & system",
-      "topic": "Grid / transmission",
-      "company": "GUNKUL",
-      "title": "Floating Solar Farm",
-      "capacity_mw": null,
-      "status_after": null,
-      "materiality_score": 7,
-      "confidence": 0.75,
-      "source_name": "GUNKUL SET announcements",
-      "source_url": "https://www.gunkul.com/en/businesses/energy-business/floating-solar-farm"
-    },
-    {
-      "event_date": null,
-      "category": "Other",
-      "topic": null,
-      "company": "GUNKUL",
-      "title": "Private PPA",
-      "capacity_mw": null,
-      "status_after": null,
-      "materiality_score": 7,
-      "confidence": 0.75,
-      "source_name": "GUNKUL SET announcements",
-      "source_url": "https://www.gunkul.com/en/businesses/energy-business/private-ppa"
-    },
-    {
-      "event_date": null,
-      "category": "Grid & system",
-      "topic": "Grid / transmission",
-      "company": "GUNKUL",
-      "title": "High Voltage Equipment Business",
-      "capacity_mw": null,
-      "status_after": null,
-      "materiality_score": 7,
-      "confidence": 0.75,
-      "source_name": "GUNKUL SET announcements",
-      "source_url": "https://www.gunkul.com/en/businesses/high-voltage-equipment-business"
     }
   ],
   "applicable_tariff_event": {
